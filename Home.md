@@ -1,6 +1,7 @@
 Welcome to the mentoring wiki!
 
-** GroningenPHP Mentoring project
+GroningenPHP Mentoring project
+==============================
 
 The project is currently only an idea. It would be sort of a local version of [http://phpmentoring.org/](http://phpmentoring.org/) for members of GroningenPHP. 
 
