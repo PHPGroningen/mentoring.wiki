@@ -8,8 +8,8 @@ Once you have added yourself to the list, take a look through the list to see if
 
 ## Mentors Currently Accepting an Apprentice
 
-* ** Example mentor ** ([github](https://github.com/PHPGroningen)) Example description
+* **Example mentor** ([github](https://github.com/PHPGroningen)) Example description
 
 ## Apprentices Currently Accepting Mentors
 
-* ** Example mentor ** ([github](https://github.com/PHPGroningen)) Example description
+* **Example apprentice** ([github](https://github.com/PHPGroningen)) Example description
