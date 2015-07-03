@@ -2,7 +2,7 @@
 
 If you are looking for a mentor or want to become a mentor add yourself to the preferred list below. 
 
-Use this template to add yourself to the list: ```* **<Your Name>** ([<platform>](<url>)) - <Your description of your skills and interest in the program as a mentor or apprentice.>```
+Use this template to add yourself to the list: ```* **<Your Name>** ([<platform>](<url>)) - <Your description of your skills and interest in the program as a mentor or apprentice.>``` If like your mentor to help you with (references to) certain knowledge, it may be a good idea to tell how experienced you are on the subject.
 
 Example platforms:
 * **meetup** Set the url to your meetup profile. Make sure your e-mail settings allow other members to send you messages. 
