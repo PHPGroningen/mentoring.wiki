@@ -12,6 +12,7 @@ Example platforms:
 Once you have added yourself to the list, take a look through the list to see if anyone might be a good match for you. 
 
 ## Mentors Currently Accepting an Apprentice
+* ** Steffen Witvliet ([meetup](http://www.meetup.com/members/183018461/) - Developer. Though PHP is not my main programming language (I speak more ruby(on rails) I still now a lot about the principles of programming, such as writing api's, unit testing and I recently finished building my own little e-mailrpovider. I love to develop web-applications such as custom cms systems. I am experienced in front-end and back-end development. I love to coach and teach and also keep on learning new skills.
 
 * **Example mentor** ([meetup](http://www.meetup.com/GroningenPHP/members/74209472/)) Example description
 
